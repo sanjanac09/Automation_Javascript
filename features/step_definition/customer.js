@@ -1,4 +1,4 @@
-// features/step-definitions/steps.js
+
 import { Given, When, Then } from '@cucumber/cucumber';
 import { page } from '../support/browser.js';
 import { expect } from '@playwright/test';
@@ -6,7 +6,7 @@ import { setDefaultTimeout } from '@cucumber/cucumber';
 
 setDefaultTimeout(60000); // sets timeout for all steps if not overridden
 
-
+//login with valid credentials
 Given('I am already logged in and on the dashboard page',{ timeout: 100000 }, async function () {
   await page.goto('https://stage-cms.bahah.com.au/login', { timeout: 100000 });
   await page.fill('#outlined-adornment-email-login', 'gorakh@ebpearls.com.au');
@@ -14,64 +14,51 @@ Given('I am already logged in and on the dashboard page',{ timeout: 100000 }, as
   await page.click('button[type="submit"]');
   await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible();
 });
-
+//clcik on customer 
 When('I click on the "Customer" section', async function () {
   await page.click('text=Customers');
 });
-
+//clcik on add new user button
 When('I click on the "Add New" button', async function () {
   await page.click('text=Add new');
 });
-
+//customers firstname is entered
 When('I enter the customer\'s first name', async function () {
   await page.fill('input[placeholder="Enter first name"]', 'sanjana',{ timeout: 100000 });
 });
-
+//customers lastname is entered
 When('I enter the customer\'s last name', async function () {
   await page.fill('input[placeholder=\'Enter last name\']', 'Chaudhary');
 });
-
+//customers email is entered
 When('I enter the customer\'s email address', async function () {
-  await page.fill('input[placeholder=\'Your Email address\']', 'sanjana_55@gmail.com');
+  await page.fill('input[placeholder=\'Your Email address\']', 'sanjana_74@gmail.com');
 });
-
+//customers contact number is entered
 When('I enter the customer\'s contact number', async function () {
-  await page.fill('input[placeholder=\'Phone\']', '4161702580');
+  await page.fill('input[placeholder=\'Phone\']', '4012774580');
 });
-
+// profile picture is uploaded 
 When('I upload profile picture', async function () {
   await page.setInputFiles('input#image', 'test/assets/photo.jpeg');
 });
-
+//crete new user button is clicked
 When('I click "create new user" button', async function () {
-  const button = page.locator('button[type=\'submit\']');
-
-  // Wait until visible
-  await button.waitFor({ state: 'visible', timeout: 10000 });
-
-  // Check if enabled
-  const isEnabled = await button.isEnabled();
-  if (!isEnabled) {
+  const button = page.locator('button[type="submit"]');
+  await button.waitFor({ state: 'visible', timeout: 10000 }); //wait is used for button to be visible and timeout is set to 10000
+  if (!(await button.isEnabled())) {  //if button is not enabled error will be thrown
     throw new Error('Submit button is not enabled');
   }
 
-  // Scroll into view and wait a bit
-  await button.scrollIntoViewIfNeeded();
-  await page.waitForTimeout(500);
-
+  await button.scrollIntoViewIfNeeded(); //scroll function used to view button
+  await page.waitForTimeout(6000); //waits for 6 sec
   await button.click();
 });
 
-
 Then('I should see the new user added to the customer list', async function () {
- // const toast = page.locator('[role="alert"]'); // or use actual toast selector
- // await toast.waitFor({ timeout: 10000 });
+  // Wait for navigation to the expected URL
+  await expect(page).toHaveURL('https://stage-cms.bahah.com.au/app-user/list', { timeout: 15000 });
 
-  //const message = await toast.innerText();
- // expect(message).toContain('User created successfully');
-
-  await expect(page).toHaveURL('https://stage-cms.bahah.com.au/app-user/list',{ timeout: 10000 });
-  await page.waitForTimeout(3000);
-
+  // Small wait to ensure the page is fully loaded
+  await page.waitForTimeout(2000);
 });
-

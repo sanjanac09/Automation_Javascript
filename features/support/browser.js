@@ -7,7 +7,8 @@ let page = null;
 export async function launchBrowser() {
   browser = await chromium.launch({ headless: false });
   context = await browser.newContext();
-  page = await context.newPage();
+  viewport : null ;
+ page = await context.newPage();
 }
 
 export async function closeBrowser() {
