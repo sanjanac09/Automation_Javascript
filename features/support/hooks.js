@@ -1,7 +1,7 @@
 import { Before, After, setDefaultTimeout } from '@cucumber/cucumber';
-import { launchBrowser, closeBrowser } from './browser.js'; // adjust path as needed
+import { launchBrowser, closeBrowser } from './browser.js';
 
-setDefaultTimeout(40000); // optional global step timeout
+setDefaultTimeout(40000); // global step timeout
 
 Before(async () => {
   await launchBrowser();

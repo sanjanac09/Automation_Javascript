@@ -1,18 +1,17 @@
 // features/support/browser.js
 import { chromium } from 'playwright';
 
-let browser, context;
-let page = null;
+let browser, context, page;
 
 export async function launchBrowser() {
   browser = await chromium.launch({ headless: false });
   context = await browser.newContext();
-  viewport : null ;
- page = await context.newPage();
+  page = await context.newPage();
 }
 
 export async function closeBrowser() {
   await browser.close();
+  // if (browser) await browser.close();
 }
 
 export function getPage() {
