@@ -2,8 +2,8 @@ import { expect } from '@playwright/test';
 export class AdminPage{
     constructor(page)
     {
-        this.page = page;
-
+      this.page = page;
+        
      //loctors are defined here 
      //for login page and already on dashboard 
      this.emailInput = page.locator('input[placeholder="Enter your email"]');
@@ -22,6 +22,9 @@ export class AdminPage{
      //for logout page
      this.profile= page.locator('[data-testid="PersonIcon"]');
      this.logoutButton = page.locator('//p[normalize-space()=\'Logout\']');
+     //locator for table 
+     this.adminTable = page.getByRole('table');
+    
     }
     //navigates to the following url
     async gotoLoginPage()
@@ -109,5 +112,25 @@ export class AdminPage{
      {
      await this.page.waitForURL('https://stage-cms.bahah.com.au/login',{timeout:5000});
      }
+     //this function verifies the user is added in the table or not
+     async VerifyUserAdded(email)
+     {
+      await expect(this.adminTable).toContainText(email);
+     }
+     //this function verifies the status is active or not
+    async VerifyStatus(email, expectedStatus = 'Active') {
+    // Locate the row for the specific user
+    const userRow = this.page.locator('tr', { hasText: email });
 
+    // Locate the status cell inside this row (4th td -> span inside div)
+    const statusCell = userRow.locator('td:nth-child(4) >> div >> span');
+
+    // Wait and verify
+    await expect(statusCell).toHaveText(expectedStatus, { timeout: 10000 });
+}
    }
+
+
+
+
+

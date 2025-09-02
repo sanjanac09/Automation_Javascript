@@ -1,0 +1,715 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "admin;add-new-admin",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Add new admin",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 581265343
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I am already logged in and on the dashboard page of bahah",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5233331093
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click on the \"Admin users\" section",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95320392
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I click on the \"Add New user\" button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 889592040
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter the first name",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 211918332
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I enter the last name",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38944894
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter the email address",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 40890538
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I enter the contact number",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 43443897
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I click \"create new admin\" button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85736151
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I should see the toast message and new user added to the admit list",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3276768388
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I click on the profile",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 133757353
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I click logout button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 326539925
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should navigate to login page",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/adminSteps.js:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 139871544
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 155325816
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "admin",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Admin",
+    "tags": [],
+    "uri": "features/admin.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "customer;add-new-customer",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Add new customer",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 494015059
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am already logged in and on the dashboard page",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5524300093
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I click on the \"Customer\" section",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 87622794
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I click on the \"Add New\" button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1442738072
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter the customer's first name",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 878944926
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I enter the customer's last name",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 79764634
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter the customer's email address",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 82915367
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I enter the customer's contact number",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94252079
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I upload profile picture",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 75866450
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I click \"create new user\" button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6312848238
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "I should see the success message and new user added to the customer list",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:60"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5004302384,
+              "error_message": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m\n\nLocator: locator('text=User created successfully')\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n\u001b[2m  - Expect \"to.be.visible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('text=User created successfully')\u001b[22m\n\n    at Proxy.<anonymous> (/home/ebpearls/playwright/node_modules/playwright/lib/matchers/expect.js:221:24)\n    at World.<anonymous> (file:///home/ebpearls/playwright/features/step_definition/customer.js:63:33)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 111748747
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "customer;add-new-customer-with-uploading-profile-picture",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Add new customer with uploading profile picture",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 444189264
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am already logged in and on the dashboard page",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5215267926
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "I click on the \"Customer\" section",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 132484390
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I click on the \"Add New\" button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 892127969
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I enter the customer's first name",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 855184532
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I enter the customer's last name",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 74013611
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "I enter the customer's email address",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92011763
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "I enter the customer's contact number",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85375897
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "I click \"create new user\" button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6331675935
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "I should see error message \"Profile picture is a required field\"",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/customer.js:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2009550824
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 102385146
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "customer",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Customer",
+    "tags": [],
+    "uri": "features/customer.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "bahah-login;wrong-password",
+        "keyword": "Scenario",
+        "line": 38,
+        "name": "Wrong password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 576635455
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 39,
+            "name": "I am on the login page",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/login.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2989235692
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 40,
+            "name": "I enter my email",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/login.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 894125620
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "I enter wrong password",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/login.js:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 67076143
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "I click the login button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/login.js:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 123986484
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 43,
+            "name": "I should see error message",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/login.js:92"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6961798286
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1194902
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "bahah-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Bahah Login",
+    "tags": [],
+    "uri": "features/login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "forget-password;forgot-password",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Forgot password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 463282941
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page of bahah",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2183779324
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I click on the forget password",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 918686315
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "I enter email in the email field",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 212449340
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I click on send me the link button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96224187
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "I should see Email sent successfully as message",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1298648201
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 94249797
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "forget-password",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Forget password",
+    "tags": [],
+    "uri": "features/test.feature"
+  }
+]

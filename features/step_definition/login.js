@@ -1,9 +1,8 @@
 import { Given, When, Then } from '@cucumber/cucumber';
 import { expect } from '@playwright/test';
 import browser from '../support/browser.js';
-import {page} from '../support/browser.js';
-const { launchBrowser, closeBrowser, getPage } = browser;  // Destructure manually
 
+const { launchBrowser, closeBrowser, getPage } = browser;  
 
 Given('I am on the login page', { timeout: 100000 }, async () => { 
   await launchBrowser(); //launching browser

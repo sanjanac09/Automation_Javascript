@@ -1,6 +1,6 @@
 
 import { Given, When, Then } from '@cucumber/cucumber';
-import { page } from '../support/browser.js';
+import {launchBrowser } from '../support/browser.js';
 import { expect } from '@playwright/test';
 import { setDefaultTimeout } from '@cucumber/cucumber';
 

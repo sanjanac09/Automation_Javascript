@@ -1,0 +1,105 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "forget-password;forgot-password",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Forgot password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 556261697
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page of bahah",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2418448018
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I click on the forget password",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 948563434
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "I enter email in the email field",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 219024835
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I click on send me the link button",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 91052669
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "I should see Email sent successfully as message",
+            "match": {
+              "location": "file:/home/ebpearls/playwright/features/step_definition/forgotPasswordSteps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1308991732
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116759285
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "forget-password",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Forget password",
+    "tags": [],
+    "uri": "features/test.feature"
+  }
+]

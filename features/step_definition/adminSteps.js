@@ -1,72 +1,69 @@
-import { Given, When , Then } from "@cucumber/cucumber";
-import {page} from '../support/browser.js';
+import { Given, When, Then } from "@cucumber/cucumber";
+import { launchBrowser } from '../support/browser.js';
 import { AdminPage } from '../../pages/admin_page.js';
 
-let  adminPage ;
-Given('I am already logged in and on the dashboard page of bahah',{ timeout: 100000 }, async function () {
-  adminPage = new AdminPage(page);
-  await adminPage.gotoLoginPage();
+let adminPage;
+
+Given('I am already logged in and on the dashboard page of bahah', { timeout: 100000 }, async function () {
+  const page = await launchBrowser();          // Launch browser and get page
+  adminPage = new AdminPage(page);             // Pass page to AdminPage
+  await adminPage.gotoLoginPage();             // Go to login page
   await adminPage.email('gorakh@ebpearls.com.au');
   await adminPage.enterPassword('Password@1');
   await adminPage.SignInNow(); 
-  await adminPage.dashboard();
-  
+  await adminPage.dashboard();                 // Wait for dashboard
 });
 
-When('I click on the "Admin users" section',async function(){
+When('I click on the "Admin users" section', async function () {
   await adminPage.gotoAdminSection();
 });
 
-When('I click on the "Add New user" button',async function()
-{
- await adminPage.clickAddNewUser();
+When('I click on the "Add New user" button', async function () {
+  await adminPage.clickAddNewUser();
 });
 
-When('I enter the first name',async function()
-{
-    await adminPage.enterFirstName('Sanjana');
-}
-);
-
-When('I enter the last name', async function(){
-    await adminPage.enterLastName('Chaudhary');
+When('I enter the first name', async function () {
+  await adminPage.enterFirstName('Sanjana');
 });
 
-When('I enter the email address', async function()
-{
-    const randomEmail = `sanjana_${Math.floor(Math.random() * 100000)}@gmail.com`;
-    await adminPage.enterEmail(randomEmail);
+When('I enter the last name', async function () {
+  await adminPage.enterLastName('Chaudhary');
 });
 
-When('I enter the contact number', async function()
-{
-      const randomNumber = `+61 48${Math.floor(100000 + Math.random() * 899999)}`; // Generates a number like +61 48XXXXXX
-      await adminPage.enterContact(randomNumber);
+When('I enter the email address', async function () {
+  // Store the generated email in Cucumber world to use later
+  this.randomEmail = `sanjana_${Math.floor(Math.random() * 100000)}@gmail.com`;
+  await adminPage.enterEmail(this.randomEmail);
 });
 
-When('I click "create new admin" button',async function()
-{
-   await adminPage.submitForm();
+When('I enter the contact number', async function () {
+  const randomNumber = `+61 48${Math.floor(100000 + Math.random() * 899999)}`;
+  await adminPage.enterContact(randomNumber);
 });
 
-Then('I should see the toast message and new user added to the admit list',async function()
-{
-      await adminPage.verifyToastMessage();
-      await adminPage.verifyUserAdded();
+When('I click "create new admin" button', async function () {
+  await adminPage.submitForm();
 });
 
-When ('I click on the profile',async function()
-{
+Then('I should see the toast message and new user added to the admit list', async function () {
+  await adminPage.verifyToastMessage();
+  await adminPage.VerifyUserAdded(this.randomEmail);  // Verify the user using stored email
+  await adminPage.page.waitForTimeout(5000);  
+});
+
+Then('I should see the status as "Active"', async function () {
+  await adminPage.VerifyStatus(this.randomEmail, 'Active');  // Verify the status using stored email
+});
+
+When('I click on the profile', async function () {
   await adminPage.clickProfile();
-  
 });
 
-When ('I click logout button',async function()
-{
+When('I click logout button', async function () {
   await adminPage.clickLogout();
 });
 
-Then('I should navigate to login page',async function()
-{
-  await adminPage.VerifyLogout();
+Then('I should navigate to login page', async function () {
+  await adminPage.VerifyLogout();    // Only check logout here
 });
+
